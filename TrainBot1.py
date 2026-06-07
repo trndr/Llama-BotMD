@@ -119,5 +119,5 @@ trainer = train_on_responses_only(
 trainer_stats = trainer.train()
 
 
-model.save_pretrained("Bot1")
-tokenizer.save_pretrained("Bot1")
+model.save_pretrained("Llama-BotMD1")
+tokenizer.save_pretrained("Llama-BotMD1")

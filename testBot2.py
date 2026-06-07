@@ -9,7 +9,7 @@ reloaded_dataset = load_from_disk("test_set")
 
 
 model, tokenizer = FastLanguageModel.from_pretrained(
-                        model_name = "Bot2", # YOUR MODEL YOU USED FOR TRAINING
+                        model_name = "Llama-BotMD2", # YOUR MODEL YOU USED FOR TRAINING
                         max_seq_length = max_seq_length,
                         dtype = dtype,
                         load_in_4bit = load_in_4bit,
